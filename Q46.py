@@ -1,0 +1,5 @@
+t = (10, 20, 30, 40, 50)
+print("First element using positive index:", t[0])
+print("Third element using positive index:", t[2])
+print("Last element using negative index:", t[-1])
+print("Second last element using negative index:", t[-2])
